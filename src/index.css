@@ -1,0 +1,207 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: sans-serif;
+}
+
+/* TOPBAR */
+
+.topbar {
+  padding: 1rem;
+  background: #000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search-input {
+  padding: 0.5rem;
+  width: 250px;
+}
+
+/* SHOWS */
+
+.shows {
+  padding: 2rem;
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+
+  gap: 1rem;
+}
+
+.show-card {
+  text-decoration: none;
+  color: white;
+
+  background: #1b1b1b;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  transition: transform 0.2s;
+}
+
+.show-card:hover {
+  transform: scale(1.03);
+}
+
+.show-card img {
+  width: 100%;
+}
+
+.show-card h3,
+.show-card p {
+  padding-inline: 1rem;
+}
+
+/* SHOW INFO */
+
+.content {
+  width: 1000px;
+  max-width: 90%;
+  margin: auto;
+  padding: 2rem;
+}
+
+.show-info {
+  display: flex;
+  gap: 2rem;
+}
+
+.poster {
+  width: 250px;
+  border-radius: 12px;
+}
+
+.summary {
+  line-height: 1.6;
+}
+
+/* SEASONS */
+
+.seasons {
+  margin-top: 2rem;
+
+  display: grid;
+  gap: 1rem;
+}
+
+.season-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.season {
+  background: #1b1b1b;
+
+  padding: 1rem;
+
+  border-radius: 12px;
+
+  transition: background 0.2s;
+}
+
+.season:hover {
+  background: #333;
+}
+
+.season-header {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* EPISODES */
+
+.episodes {
+  width: 1000px;
+  max-width: 90%;
+  margin: auto;
+
+  padding: 2rem;
+
+  display: grid;
+  gap: 1rem;
+}
+
+.episode-card {
+  display: flex;
+
+  gap: 1rem;
+
+  background: #1b1b1b;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+}
+
+.episode-card img {
+  width: 250px;
+}
+
+.episode-info {
+  padding: 1rem;
+}
+
+.episode-number {
+  width: fit-content;
+
+  padding: 0.5rem 1rem;
+
+  border-radius: 999px;
+
+  margin-bottom: 1rem;
+
+  color: white;
+}
+
+/* RATINGS */
+
+.rating-0 {
+  background: #2b0a27;
+}
+.rating-1 {
+  background: #451010;
+}
+.rating-2 {
+  background: #922323;
+}
+.rating-3 {
+  background: #c53030;
+}
+.rating-4 {
+  background: #c53030;
+}
+.rating-5 {
+  background: #c53030;
+}
+.rating-6 {
+  background: #dd6b20;
+}
+.rating-7 {
+  background: #f6e05e;
+  color: #333;
+}
+.rating-8 {
+  background: #48bb78;
+}
+.rating-9 {
+  background: #2f855a;
+}
+.rating-10 {
+  background: #4caf50;
+}
